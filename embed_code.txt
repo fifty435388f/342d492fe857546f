@@ -1,0 +1,9 @@
+Video URL:
+https://fifty435388f.github.io/player/?list=https://raw.githubusercontent.com/fifty435388f/342d492fe857546f/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://fifty435388f.github.io/player/?list=https://raw.githubusercontent.com/fifty435388f/342d492fe857546f/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/f4903ed1c54a173d49c24e44297ee15e.srt
+  - hin (Toonworld4all.me): https://user-images.dizzyhost.tech/subtitles/a6d03f25848b4d2fcb6fb7aca2fe3943.srt
